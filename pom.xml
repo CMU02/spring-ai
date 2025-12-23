@@ -81,6 +81,7 @@
 		<module>vector-stores/spring-ai-redis-store</module>
 		<module>vector-stores/spring-ai-typesense-store</module>
 		<module>vector-stores/spring-ai-weaviate-store</module>
+		<module>vector-stores/spring-ai-sqlserver-store</module>
 
 
 		<module>auto-configurations/common/spring-ai-autoconfigure-retry</module>
